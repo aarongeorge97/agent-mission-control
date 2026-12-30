@@ -15,7 +15,7 @@ export function LiveClock() {
         minute: "2-digit",
         second: "2-digit",
         hour12: true,
-        timeZone: "America/New_York"
+        timeZone: "America/Chicago"
       }))
     }
     
@@ -28,7 +28,7 @@ export function LiveClock() {
     return (
       <div className="text-right">
         <div className="text-2xl font-semibold text-blue-700">--:--:--</div>
-        <div className="text-sm text-slate-500">Springfield, OH • EST</div>
+        <div className="text-sm text-slate-500">Springfield, IL • local time</div>
       </div>
     )
   }
@@ -36,7 +36,7 @@ export function LiveClock() {
   return (
     <div className="text-right">
       <div className="text-2xl font-semibold text-blue-700">{time}</div>
-      <div className="text-sm text-slate-500">Springfield, OH • EST</div>
+      <div className="text-sm text-slate-500">Springfield, IL • local time</div>
     </div>
   )
 }

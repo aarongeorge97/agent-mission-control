@@ -72,7 +72,7 @@ export default function Dashboard() {
               <div className="bg-blue-50 p-3 rounded-md border-l-[3px] border-blue-500">
                 <p className="text-sm font-semibold text-blue-800 mb-1">Revenue Intelligence Agent</p>
                 <p className="text-xs text-slate-600">
-                  Reconciling Harbor wire confirmations against bank deposits (Week 12)
+                  Reconciling Harbor wire confirmations against bank deposits
                 </p>
               </div>
             </div>

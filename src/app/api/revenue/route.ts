@@ -25,10 +25,7 @@ export async function GET() {
           amount: businessData.revenueBreakdown.growthAccount.amount,
           percentage: businessData.revenueBreakdown.growthAccount.percentage,
           monthlyRunRate: businessData.growthAccount.monthlyRunRate,
-          standardRate: businessData.growthAccount.standardRate,
-          premiumRate: businessData.growthAccount.premiumRate,
           paymentReliability: businessData.growthAccount.paymentReliability,
-          freightSavings: businessData.growthAccount.freightSavings,
         },
         servicesAccount: {
           amount: businessData.revenueBreakdown.servicesAccount.amount,

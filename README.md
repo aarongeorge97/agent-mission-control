@@ -2,7 +2,9 @@
 
 [![ci](https://github.com/aarongeorge97/agent-mission-control/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/agent-mission-control/actions/workflows/ci.yml)
 
-A Next.js 14 dashboard for watching a fleet of AI agents run a small business: agent status and token cost, a live activity feed, revenue by account, a store-performance table, a lead pipeline, a task board, a calendar, contacts and searchable memory.
+**A dashboard for watching a fleet of AI agents run a small business: who is running, what each one costs in tokens, and what it just did.** Next.js 14. A test fails if a page holds a typed-in dollar amount or percentage change instead of one computed from the data file.
+
+Also on screen: revenue by account, a store-performance table, a lead pipeline, a task board, a calendar, contacts and searchable memory.
 
 **All data is synthetic.** The company ("Northwind Provisions") and every person, account and number are fictional. The figures were made up for this demo.
 
@@ -33,6 +35,12 @@ Every figure on every page is computed from `src/lib/data.ts`, and a test (`test
 ## Stack
 
 Next.js 14 (app router), React 18, TypeScript, Tailwind, Radix primitives, lucide icons.
+
+## What this is not
+
+- **Not connected to any agent.** Every figure comes from `src/lib/data.ts`, a file of made-up numbers. Nothing on it is live.
+- **Not a monitoring tool yet.** It shows what a person would want to glance at. It does not alert, and it does not stop an agent.
+- **Lightly tested.** One test file with 3 tests. It guards the no-hardcoded-figures rule.
 
 ## Why it exists
 

@@ -4,17 +4,13 @@
 export const businessData = {
   growthAccount: {
     monthlyRunRate: 27000,
-    standardRate: 80,
-    premiumRate: 95,
     paymentReliability: 100,
-    loiTarget: 100,
-    freightSavings: 50.0,
   },
 
   anchorAccount: {
     weeklyRunRate: 9000,
-    stores: 9,
-    activeUsers: 300,
+    stores: 7,
+    activeUsers: 247,
     monthlyRevenue: 36000,
   },
 
@@ -23,7 +19,7 @@ export const businessData = {
     netOperatingIncome: 12000,
     grossProfit: 30000,
     grossProfitMargin: 33.3,
-    profitGrowth: 20,
+    profitGrowth: 25,
   },
 
   // Synthetic prior-month figures so the dashboard can show month-over-month change.
@@ -34,15 +30,13 @@ export const businessData = {
   },
 
   stores: [
-    { code: '101', location: 'Springfield, IL', type: 'Performing', weeklyRevenue: 1400, avg3Month: 1380, users: 40, velocity: 'Stabilization & upselling', status: 'ANCHOR' },
-    { code: '102', location: 'Riverton, WY', type: 'Growth Opp', weeklyRevenue: 1300, avg3Month: 1280, users: 38, velocity: 'High-signal reactivation', status: 'REACTIVATE' },
-    { code: '103', location: 'Lakeside, OR', type: 'Growth Opp', weeklyRevenue: 1200, avg3Month: 1180, users: 36, velocity: 'Local marketing test', status: 'OPTIMIZE' },
-    { code: '104', location: 'Fairview, TN', type: 'Growth Opp', weeklyRevenue: 1100, avg3Month: 1080, users: 35, velocity: 'Cashier incentive pilot', status: 'PILOT' },
-    { code: '105', location: 'Oakdale, CA', type: 'Growth Opp', weeklyRevenue: 1000, avg3Month: 980, users: 34, velocity: 'Cross-promo with 101', status: 'GROWING' },
-    { code: '106', location: 'Maple Heights, IL', type: 'Regional satellite', weeklyRevenue: 900, avg3Month: 880, users: 33, velocity: 'Watch seasonal dip', status: 'WATCH' },
-    { code: '107', location: 'Hillcrest, TX', type: 'Growth Opp', weeklyRevenue: 800, avg3Month: 780, users: 31, velocity: 'Declining, needs review', status: 'URGENT' },
-    { code: '108', location: 'Stonebridge, VT', type: 'Regional satellite', weeklyRevenue: 700, avg3Month: 680, users: 29, velocity: 'Low volume', status: 'DEPRIORITIZE' },
-    { code: '109', location: 'Eastport, ME', type: 'Growth Opp', weeklyRevenue: 600, avg3Month: 580, users: 24, velocity: 'Steady growth', status: 'STABLE' },
+    { code: '101', location: 'Springfield, IL', type: 'Performing', weeklyRevenue: 1700, avg3Month: 1680, users: 40, velocity: 'Stabilization & upselling', status: 'ANCHOR' },
+    { code: '102', location: 'Riverton, WY', type: 'Growth Opp', weeklyRevenue: 1500, avg3Month: 1480, users: 38, velocity: 'High-signal reactivation', status: 'REACTIVATE' },
+    { code: '103', location: 'Lakeside, OR', type: 'Growth Opp', weeklyRevenue: 1400, avg3Month: 1380, users: 36, velocity: 'Local marketing test', status: 'OPTIMIZE' },
+    { code: '104', location: 'Fairview, TN', type: 'Growth Opp', weeklyRevenue: 1300, avg3Month: 1280, users: 35, velocity: 'Staff training pilot', status: 'PILOT' },
+    { code: '105', location: 'Oakdale, CA', type: 'Growth Opp', weeklyRevenue: 1200, avg3Month: 1180, users: 34, velocity: 'Cross-promo with 101', status: 'GROWING' },
+    { code: '106', location: 'Maple Heights, IL', type: 'Regional satellite', weeklyRevenue: 1000, avg3Month: 980, users: 33, velocity: 'Watch seasonal dip', status: 'WATCH' },
+    { code: '107', location: 'Hillcrest, TX', type: 'Growth Opp', weeklyRevenue: 900, avg3Month: 880, users: 31, velocity: 'Declining, needs review', status: 'URGENT' },
   ],
 
   revenueBreakdown: {
@@ -80,20 +74,20 @@ export const tasks = {
     { id: 4, title: 'Hillcrest Store Review', description: 'Address declining performance', priority: 'urgent', date: 'Today' },
   ],
   inProgress: [
-    { id: 5, title: 'Driver Pay Run', description: 'Processing this week\'s payments', priority: 'high', date: 'Today', timeBlock: '3:30-8:30pm' },
+    { id: 5, title: 'Driver Pay Run', description: 'Processing this week\'s payments', priority: 'high', date: 'Today', timeBlock: '1:00-3:00pm' },
     { id: 6, title: 'Lead Scoring', description: 'Ranking warm leads from pipeline', priority: 'medium', date: 'Today' },
   ],
   done: [
     { id: 7, title: 'January Report', description: 'Finalized monthly performance report', priority: 'high', date: 'Yesterday' },
-    { id: 8, title: 'Weekly Invoice', description: 'Sent Week 12 invoice', priority: 'medium', date: 'Yesterday' },
+    { id: 8, title: 'Weekly Invoice', description: 'Sent this week\'s invoice', priority: 'medium', date: 'Yesterday' },
   ],
 }
 
 export const memories = [
   { id: 1, title: '📊 January Performance', date: 'Reconciled', content: 'Revenue: $90,000 | Gross Profit: $30,000 (33.3%) | Breakdown: Anchor Retail 40%, Harbor Foods 30%, services 20%, other 10%.' },
-  { id: 2, title: '⏰ Driver Pay Run: Today 3:30-8:30pm', date: 'Time Block: 5 hours', content: 'Scheduled time block for processing the weekly driver pay run. Follow-up with Sam also scheduled in this window.' },
+  { id: 2, title: '⏰ Driver Pay Run: Today 1:00-3:00pm', date: 'Time Block: 2 hours', content: 'Scheduled time block for processing the weekly driver pay run. Follow-up with Sam also scheduled in this window.' },
   { id: 3, title: '💼 Weekly Priorities', date: 'General • 3 items', content: 'Finance sync, vendor terms review, new-lead follow-ups requiring attention.' },
-  { id: 4, title: '🎯 Program Allocations', date: 'Finance • Multiple items', content: 'Two program allocations and follow-up tasks pending.' },
+  { id: 4, title: '🎯 Budget Review', date: 'Finance • 2 items', content: 'Two budget lines and follow-up tasks pending.' },
   { id: 5, title: '👥 Client Meetings', date: 'Scheduled', content: 'Three client check-ins on the calendar this week.' },
 ]
 

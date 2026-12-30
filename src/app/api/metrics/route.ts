@@ -32,7 +32,7 @@ export async function GET() {
       },
       currentFocus: {
         agent: "Revenue Intelligence Agent",
-        task: "Reconciling Harbor wire confirmations against bank deposits (Week 12)",
+        task: "Reconciling Harbor wire confirmations against bank deposits",
       }
     }
   })
