@@ -26,7 +26,7 @@ const teamSections = [
   {
     title: "AI Agents",
     members: [
-      { name: "Orchestrator", role: "Main Orchestrator", initials: "CL" },
+      { name: "Orchestrator", role: "Main Orchestrator", initials: "OR" },
       { name: "Revenue Intel", role: "Financial Analysis", initials: "RI" },
       { name: "Email Monitor", role: "Communications", initials: "EM" },
       { name: "Fleet Ops", role: "Logistics", initials: "FO" },

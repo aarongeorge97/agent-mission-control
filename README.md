@@ -4,7 +4,7 @@
 
 A Next.js 14 dashboard for watching a fleet of AI agents run a small business: agent status and token cost, a live activity feed, revenue by account, a store-performance table, a lead pipeline, a task board, a calendar, contacts and searchable memory.
 
-**All data is synthetic.** The company ("Northwind Provisions") and every person, account and number are fictional. Real operations data was removed before this was published, and the data layer was rewritten to the same shape so every page still works.
+**All data is synthetic.** The company ("Northwind Provisions") and every person, account and number are fictional. The figures were made up for this demo.
 
 ![The dashboard: active agents with token cost, a live activity feed, and revenue and account metrics](docs/dashboard.jpg)
 

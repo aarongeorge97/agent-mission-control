@@ -64,7 +64,7 @@ export function Sidebar() {
       <div className="p-5 border-t border-slate-800">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-full bg-gradient-to-br from-blue-500 to-purple-500 flex items-center justify-center text-white font-semibold text-sm">
-            AG
+            AM
           </div>
           <div>
             <h3 className="text-white text-sm font-medium">Alex Morgan</h3>

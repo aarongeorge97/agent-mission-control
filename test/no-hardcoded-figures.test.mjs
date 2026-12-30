@@ -1,5 +1,5 @@
 // Every business figure shown in the UI must come from src/lib/data.ts (the one synthetic data source).
-// A literal amount in a page or component is how real numbers once slipped into this repo, so it fails here.
+// A literal amount in a page or component bypasses that source, so it fails here.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

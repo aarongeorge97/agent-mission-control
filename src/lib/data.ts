@@ -3,7 +3,7 @@
 // (the API routes under src/app/api read from here).
 export const businessData = {
   growthAccount: {
-    monthlyRunRate: 24000,
+    monthlyRunRate: 27000,
     standardRate: 80,
     premiumRate: 95,
     paymentReliability: 100,
@@ -12,10 +12,10 @@ export const businessData = {
   },
 
   anchorAccount: {
-    weeklyRunRate: 16000,
+    weeklyRunRate: 9000,
     stores: 9,
     activeUsers: 300,
-    monthlyRevenue: 60000,
+    monthlyRevenue: 36000,
   },
 
   january: {
@@ -34,22 +34,22 @@ export const businessData = {
   },
 
   stores: [
-    { code: '101', location: 'Springfield, OH', type: 'Performing', weeklyRevenue: 7200, avg3Month: 7100, users: 140, velocity: 'Stabilization & upselling', status: 'ANCHOR' },
-    { code: '102', location: 'Riverton, PA', type: 'Growth Opp', weeklyRevenue: 3600, avg3Month: 3500, users: 58, velocity: 'High-signal reactivation', status: 'REACTIVATE' },
-    { code: '103', location: 'Lakeside, MI', type: 'Growth Opp', weeklyRevenue: 1500, avg3Month: 1480, users: 18, velocity: 'Local marketing test', status: 'OPTIMIZE' },
-    { code: '104', location: 'Fairview, MI', type: 'Growth Opp', weeklyRevenue: 1400, avg3Month: 1420, users: 16, velocity: 'Cashier incentive pilot', status: 'PILOT' },
-    { code: '105', location: 'Oakdale, OH', type: 'Growth Opp', weeklyRevenue: 950, avg3Month: 930, users: 21, velocity: 'Cross-promo with 101', status: 'GROWING' },
-    { code: '106', location: 'Maple Heights, MI', type: 'Regional satellite', weeklyRevenue: 700, avg3Month: 720, users: 12, velocity: 'Watch seasonal dip', status: 'WATCH' },
-    { code: '107', location: 'Hillcrest, OH', type: 'Growth Opp', weeklyRevenue: 450, avg3Month: 480, users: 10, velocity: 'Declining, needs review', status: 'URGENT' },
-    { code: '108', location: 'Stonebridge, PA', type: 'Regional satellite', weeklyRevenue: 400, avg3Month: 410, users: 5, velocity: 'Low volume', status: 'DEPRIORITIZE' },
-    { code: '109', location: 'Eastport, OH', type: 'Growth Opp', weeklyRevenue: 800, avg3Month: 790, users: 45, velocity: 'Steady growth', status: 'STABLE' },
+    { code: '101', location: 'Springfield, IL', type: 'Performing', weeklyRevenue: 1400, avg3Month: 1380, users: 40, velocity: 'Stabilization & upselling', status: 'ANCHOR' },
+    { code: '102', location: 'Riverton, WY', type: 'Growth Opp', weeklyRevenue: 1300, avg3Month: 1280, users: 38, velocity: 'High-signal reactivation', status: 'REACTIVATE' },
+    { code: '103', location: 'Lakeside, OR', type: 'Growth Opp', weeklyRevenue: 1200, avg3Month: 1180, users: 36, velocity: 'Local marketing test', status: 'OPTIMIZE' },
+    { code: '104', location: 'Fairview, TN', type: 'Growth Opp', weeklyRevenue: 1100, avg3Month: 1080, users: 35, velocity: 'Cashier incentive pilot', status: 'PILOT' },
+    { code: '105', location: 'Oakdale, CA', type: 'Growth Opp', weeklyRevenue: 1000, avg3Month: 980, users: 34, velocity: 'Cross-promo with 101', status: 'GROWING' },
+    { code: '106', location: 'Maple Heights, IL', type: 'Regional satellite', weeklyRevenue: 900, avg3Month: 880, users: 33, velocity: 'Watch seasonal dip', status: 'WATCH' },
+    { code: '107', location: 'Hillcrest, TX', type: 'Growth Opp', weeklyRevenue: 800, avg3Month: 780, users: 31, velocity: 'Declining, needs review', status: 'URGENT' },
+    { code: '108', location: 'Stonebridge, VT', type: 'Regional satellite', weeklyRevenue: 700, avg3Month: 680, users: 29, velocity: 'Low volume', status: 'DEPRIORITIZE' },
+    { code: '109', location: 'Eastport, ME', type: 'Growth Opp', weeklyRevenue: 600, avg3Month: 580, users: 24, velocity: 'Steady growth', status: 'STABLE' },
   ],
 
   revenueBreakdown: {
-    anchorAccount: { amount: 60000, percentage: 67 },
-    growthAccount: { amount: 24000, percentage: 27 },
-    servicesAccount: { amount: 4000, percentage: 4 },
-    others: { amount: 2000, percentage: 2 },
+    anchorAccount: { amount: 36000, percentage: 40 },
+    growthAccount: { amount: 27000, percentage: 30 },
+    servicesAccount: { amount: 18000, percentage: 20 },
+    others: { amount: 9000, percentage: 10 },
   }
 }
 
@@ -90,7 +90,7 @@ export const tasks = {
 }
 
 export const memories = [
-  { id: 1, title: '📊 January Performance', date: 'Reconciled', content: 'Revenue: $90,000 | Gross Profit: $30,000 (33.3%) | Breakdown: Anchor Retail 67%, Harbor Foods 27%, services 4%, other 2%.' },
+  { id: 1, title: '📊 January Performance', date: 'Reconciled', content: 'Revenue: $90,000 | Gross Profit: $30,000 (33.3%) | Breakdown: Anchor Retail 40%, Harbor Foods 30%, services 20%, other 10%.' },
   { id: 2, title: '⏰ Driver Pay Run: Today 3:30-8:30pm', date: 'Time Block: 5 hours', content: 'Scheduled time block for processing the weekly driver pay run. Follow-up with Sam also scheduled in this window.' },
   { id: 3, title: '💼 Weekly Priorities', date: 'General • 3 items', content: 'Finance sync, vendor terms review, new-lead follow-ups requiring attention.' },
   { id: 4, title: '🎯 Program Allocations', date: 'Finance • Multiple items', content: 'Two program allocations and follow-up tasks pending.' },
